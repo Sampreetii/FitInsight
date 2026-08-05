@@ -1,8 +1,8 @@
-streamlit
-torch
-transformers
-scikit-learn
-nltk
-PyPDF2
-reportlab
-numpy
+streamlit==1.46.1
+torch==2.7.1
+transformers==4.53.3
+scikit-learn==1.7.1
+nltk==3.9.1
+PyPDF2==3.0.1
+reportlab==4.4.3
+numpy==2.3.2
